@@ -1,19 +1,19 @@
 {
   "sites": [
     {
-      "key": "aidan",
-      "name": "艾旦资源",
+      "key": "wujin",
+      "name": "无尽资源",
       "type": 1,
-      "api": "https://www.lovedan.net/api.php/provide/vod/",
+      "api": "https://api.wujinapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
     },
     {
-      "key": "wujin",
-      "name": "无尽资源",
+      "key": "aidan",
+      "name": "艾旦资源",
       "type": 1,
-      "api": "https://api.wujinapi.com/api.php/provide/vod",
+      "api": "https://www.lovedan.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
@@ -122,15 +122,6 @@
       "name": "大众影视",
       "type": 1,
       "api": "https://cdn.dzzyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
-      "key": "chuangxiang",
-      "name": "创享资源",
-      "type": 1,
-      "api": "https://ys.cxkjg.cn/api/provide/vod/",
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 1
